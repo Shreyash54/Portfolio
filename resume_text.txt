@@ -1,0 +1,49 @@
+Shreyash Gupta
+Thane, Maharashtra
+♂phone+91 7304606015 /envel⌢peshreyashgupta60@gmail.com /linkedinLinkedIn /githubGitHub
+Professional Summary
+Aspiring Data Engineer with hands-on experience in Python, Spark, and SQL, specializing in building efficient data
+pipelines and analytics solutions. Adept at working with large datasets, optimizing data workflows, and supporting
+business intelligence initiatives. Possess a solid understanding of machine learning, artificial intelligence, and data
+analysis principles. Eager to contribute to innovative projects while continuously expanding technical and
+problem-solving skills.
+Education
+Post Graduate in Big Data Analytics Aug 2025 – Feb 2026
+Center for Development of Advanced Computing, Mumbai Grade A
+B.Tech Computer Engineering (Honors in AI & ML) July 2020 – July 2024
+A.P. Shah Institute of Technology, Thane CGPA: 8.52
+Technical Skills
+Programming & Databases: Python, SQL, MySQL
+Big Data & Cloud: PySpark, Databricks, AWS
+Visualization & Reporting: Power BI, Tableau, Streamlit
+Tools: GitHub, VS Code, PyCharm, Linux
+Projects
+AML Sentinel |Python, SQL, PySpark, AWS, Power BI, RAG, ML : GitHub
+–Translated financial compliance business objectives into scalable fraud detection analytics workflows.
+–Developed structured datasets detecting structuring, money mule activity, round-tripping, and abnormal transactions.
+–Designed optimized SQL queries and PySpark transformations supporting high-volume transaction analytics.
+–Implemented Isolation Forest model enabling risk-based anomaly detection.
+–Productionalized AI analytics application using RAG to generate explainable SAR reports.
+–Built Power BI dashboards delivering actionable compliance insights and performance monitoring.
+–Designed scalable data models supporting long-term analytics platform development.
+Airbnb Analytics |AWS S3, Databricks, SQL : GitHub
+–Designed end-to-end data pipelines processing 1K+ listing datasets using Medallion Architecture.
+–Developed star schema data models improving business reporting and analytics workflows.
+–Built incremental ELT pipelines reducing processing time by 35%.
+–Optimized SQL transformations improving query performance by 40%.
+–Created analytics-ready datasets supporting visualization and decision-support reporting.
+HealthAssured |Python, SQL, Flask, LSTM, Streamlit, Power BI : GitHub
+–Developed deep learning analytics application for classification of health misinformation content.
+–Built LSTM model improving reliability through contextual content analysis.
+–Developed real-time analytics dashboards using Streamlit and Power BI.
+–Translated user requirements into deployable AI analytics features improving decision support.
+–Research published at IEEE 2024 on AI-driven misinformation detection.
+Certifications
+•AWS Academy Cloud Foundations
+•AWS Data Engineering Foundations
+•AWS Machine Learning Foundations
+•AWS Generative AI Foundations
+•NDG Linux Essentials
+Achievements
+•Published and presented AI research paper at IEEE 2024
+•Contributed to technical and academic event initiatives demonstrating collaboration and leadership

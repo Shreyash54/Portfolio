@@ -1,0 +1,520 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shreyash Gupta | Data Engineer Portfolio</title>
+    <meta name="description"
+        content="Portfolio of Shreyash Gupta, an aspiring Data Engineer specializing in Python, Spark, and SQL.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="bg-gradient">
+        <div class="bg-blob blob-1"></div>
+        <div class="bg-blob blob-2"></div>
+    </div>
+
+    <nav>
+        <div class="container nav-content">
+            <a href="#home" class="logo">SG.</a>
+            <button class="mobile-nav-toggle" aria-label="Toggle navigation">
+                <i class="fas fa-bars"></i>
+            </button>
+            <div class="nav-links">
+
+                <a href="#about">About</a>
+                <a href="#skills">Skills</a>
+                <a href="#projects">Projects</a>
+                <a href="#resume">Resume</a>
+                <a href="#hobbies">Hobbies</a>
+                <a href="#contact">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <header class="hero">
+        <div class="container hero-content">
+            <div class="profile-img-container">
+                <img src="images/profile.jpg" alt="Shreyash Gupta">
+            </div>
+            <h1>Hi, I'm <span id="typing-name" class="gradient-text">Shreyash Gupta</span></h1>
+
+            <p>Data Enthusiast</p>
+            <div class="hero-btns">
+                <a href="#projects" class="btn btn-primary">View My Work</a>
+            </div>
+        </div>
+    </header>
+
+    <section id="about">
+        <div class="container">
+            <h2>About Me</h2>
+            <div class="card" style="margin-bottom: 3rem;">
+                <p>Hi There ,My name is Shreyash Gupta a Computer Engineering graduate from the University of Mumbai,
+                    with
+                    specialized training through the PG-DBDA program where I developed strong expertise in data
+                    analysis, data engineering, and business intelligence technologies.
+                    My core strength lies in working with data to derive meaningful business insights. I have hands-on
+                    experience using SQL to extract, transform, and analyze large datasets, along with Python libraries
+                    such as Pandas, NumPy, and Matplotlib for data cleaning, automation, and exploratory data analysis.
+                </p>
+            </div>
+
+            <h3 style="margin-bottom: 2rem; text-align: center;">My Journey</h3>
+            <div class="timeline">
+                <div class="year-marker">2026</div>
+                <!-- CDAC -->
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="card timeline-content">
+                        <span class="timeline-badge education">Education</span>
+                        <h3>Post Graduate in Big Data Analytics</h3>
+                        <p class="school">Center for Development of Advanced Computing (CDAC), Mumbai</p>
+                        <p class="date">Aug 2025 – Feb 2026</p>
+                        <p class="result">Result: <strong>Grade A</strong></p>
+                        <div class="progress-wrapper">
+                            <span class="progress-label">Completion</span>
+                            <div class="progress-bar">
+                                <div class="progress-fill" style="width: 100%;"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- AML Sentinel -->
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="card timeline-content">
+                        <span class="timeline-badge project">Project</span>
+                        <h3>AML Sentinel</h3>
+                        <p class="school">AI-driven Anti-Money Laundering Framework</p>
+                        <p class="date">Dec 2025 – Jan 2026</p>
+                        <p class="result">Focus: <strong>Fraud Detection & RAG</strong></p>
+                    </div>
+                </div>
+
+                <div class="year-marker" style="margin-top: 2rem;">2025</div>
+                <!-- Airbnb Analytics -->
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="card timeline-content">
+                        <span class="timeline-badge project">Project</span>
+                        <h3>Airbnb Analytics</h3>
+                        <p class="school">Big Data Pipelines & ELT Optimization</p>
+                        <p class="date">Nov 2025 – Dec 2025</p>
+                        <p class="result">Focus: <strong>Medallion Architecture</strong></p>
+                    </div>
+                </div>
+
+                <div class="year-marker" style="margin-top: 2rem;">2024</div>
+                <!-- APSIT -->
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="card timeline-content">
+                        <span class="timeline-badge education">Education</span>
+                        <h3>B.Tech Computer Engineering (Honors in AI & ML)</h3>
+                        <p class="school">A.P. Shah Institute of Technology (APSIT), Thane</p>
+                        <p class="date">July 2020 – July 2024</p>
+                        <p class="result">Result: <strong>CGPA 8.52</strong></p>
+                        <div class="progress-wrapper">
+                            <span class="progress-label">Completion</span>
+                            <div class="progress-bar">
+                                <div class="progress-fill" style="width: 100%;"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- HealthAssured -->
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="card timeline-content">
+                        <span class="timeline-badge project">Project</span>
+                        <h3>HealthAssured</h3>
+                        <p class="school">AI-driven Health Misinformation Detection</p>
+                        <p class="date">Jan 2024</p>
+                        <p class="result">Focus: <strong>Deep Learning & Research</strong></p>
+                    </div>
+                </div>
+
+                <div class="year-marker" style="margin-top: 2rem;">2020</div>
+                <!-- HSC -->
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="card timeline-content">
+                        <span class="timeline-badge education">Education</span>
+                        <h3>HSC Higher Secondary Education</h3>
+                        <p class="school">Anand Vishwa Gurukul</p>
+                        <p class="date">2018 – 2020</p>
+                        <p class="result">Result: <strong>74%</strong></p>
+                        <div class="progress-wrapper">
+                            <span class="progress-label">Completion</span>
+                            <div class="progress-bar">
+                                <div class="progress-fill" style="width: 100%;"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- SSC -->
+            <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="card timeline-content">
+                    <span class="timeline-badge education">Education</span>
+                    <h3>SSC Secondary School</h3>
+                    <p class="school">Thane Police School</p>
+                    <p class="date">2007 – 2018</p>
+                    <div class="progress-wrapper">
+                        <span class="progress-label">Completion</span>
+                        <div class="progress-bar">
+                            <div class="progress-fill" style="width: 100%;"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="year-marker" style="margin-top: 2rem;">2007</div>
+        </div>
+        </div>
+    </section>
+
+    <section id="skills">
+        <div class="container">
+            <h2>Technical Skills</h2>
+            <div class="card-grid">
+                <div class="card">
+                    <h3><i class="fas fa-code"></i> Programming & DBs</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Python</span>
+                        <span class="skill-tag">SQL</span>
+                        <span class="skill-tag">MySQL</span>
+                    </div>
+                </div>
+                <div class="card">
+                    <h3><i class="fas fa-cloud"></i> Big Data & Cloud</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">PySpark</span>
+                        <span class="skill-tag">Databricks</span>
+                        <span class="skill-tag">AWS</span>
+                    </div>
+                </div>
+                <div class="card">
+                    <h3><i class="fas fa-chart-bar"></i> Visualization</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Power BI</span>
+                        <span class="skill-tag">Tableau</span>
+                        <span class="skill-tag">Streamlit</span>
+                    </div>
+                </div>
+                <div class="card">
+                    <h3><i class="fas fa-tools"></i> Tools</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">GitHub</span>
+                        <span class="skill-tag">VS Code</span>
+                        <span class="skill-tag">Linux</span>
+                        <span class="skill-tag">PyCharm</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="resume">
+        <div class="container">
+            <h2>My Resume</h2>
+            <div class="card resume-container">
+                <iframe src="shreyash_gupta_feb.pdf" width="100%" height="1000px"
+                    style="border: none; border-radius: 1rem;"></iframe>
+                <div style="margin-top: 2rem; text-align: center;">
+                    <a href="shreyash_gupta_feb.pdf" download class="btn btn-primary">Download Resume PDF</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects">
+        <div class="container">
+            <h2>Featured Projects</h2>
+            <div class="card-grid">
+                <!-- Project 1 -->
+                <div class="card project-card">
+                    <h3>AML Sentinel</h3>
+                    <p>Python, SQL, PySpark, AWS, Power BI, RAG, ML</p>
+                    <ul style="margin-top: 1rem; color: #a0a0a0; font-size: 0.9rem;">
+                        <li>Translated compliance objectives into fraud detection workflows.</li>
+                        <li>Developed structured datasets for detecting money mule activity and round-tripping.</li>
+                        <li>Implemented Isolation Forest model for risk-based anomaly detection.</li>
+                        <li>Productionalized AI analytics using RAG for explainable SAR reports.</li>
+                    </ul>
+                    <div class="project-links">
+                        <a href="https://github.com/Shreyash54/AML-Senitel" class="btn btn-primary"
+                            style="padding: 0.5rem 1.2rem; font-size: 0.8rem;">View on
+                            GitHub</a>
+                    </div>
+                </div>
+                <!-- Project 2 -->
+                <div class="card project-card">
+                    <h3>Airbnb Analytics</h3>
+                    <p>AWS S3, Databricks, SQL</p>
+                    <ul style="margin-top: 1rem; color: #a0a0a0; font-size: 0.9rem;">
+                        <li>Designed end-to-end data pipelines using Medallion Architecture.</li>
+                        <li>Built incremental ELT pipelines reducing processing time by 35%.</li>
+                        <li>Optimized SQL transformations improving query performance by 40%.</li>
+                    </ul>
+                    <div class="project-links">
+                        <a href="https://github.com/Shreyash54/Airbnb-Analytics" target="_blank" class="btn btn-primary"
+                            style="padding: 0.5rem 1.2rem; font-size: 0.8rem;">View on GitHub</a>
+                    </div>
+                </div>
+                <!-- Project 3 -->
+                <div class="card project-card">
+                    <h3>HealthAssured</h3>
+                    <p>Python, SQL, Flask, LSTM, Power BI</p>
+                    <ul style="margin-top: 1rem; color: #a0a0a0; font-size: 0.9rem;">
+                        <li>Developed DL analytics for health misinformation classification.</li>
+                        <li>Built LSTM model improving reliability through contextual analysis.</li>
+                        <li>Research published at IEEE 2024 on AI-driven detection.</li>
+                    </ul>
+                    <div class="project-links">
+                        <a href="https://github.com/Shreyash54/HealthAssured-project" class="btn btn-primary"
+                            style="padding: 0.5rem 1.2rem; font-size: 0.8rem;">View on
+                            GitHub</a>
+                    </div>
+                </div>
+
+                <div class="card project-card">
+                    <h3>RecipesByEagles</h3>
+                    <p>Python, Flask, SQL, AWS</p>
+                    <ul style="margin-top: 1rem; color: #a0a0a0; font-size: 0.9rem;">
+                        <li>A Flask-based Recipe Management System that allows users to log in, browse recipes by
+                            category, view details with images, and manage recipes securely.</li>
+                    </ul>
+                    <div class="project-links">
+                        <a href="https://github.com/Shreyash54/RecepFLASKED" class="btn btn-primary"
+                            style="padding: 0.5rem 1.2rem; font-size: 0.8rem;">View on GitHub</a>
+                    </div>
+                </div>
+            </div>
+    </section>
+
+    <section id="certifications">
+        <div class="container">
+            <h2>Certifications</h2>
+            <div class="card-grid" style="grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));">
+                <div class="card" style="text-align: center; padding: 1.5rem;">
+                    <i class="fab fa-aws" style="font-size: 2rem; color: var(--accent-color); margin-bottom: 1rem;"></i>
+                    <p style="font-size: 0.9rem;">AWS Cloud Foundations</p>
+                </div>
+                <div class="card" style="text-align: center; padding: 1.5rem;">
+                    <i class="fab fa-aws" style="font-size: 2rem; color: var(--accent-color); margin-bottom: 1rem;"></i>
+                    <p style="font-size: 0.9rem;">AWS Data Engineering</p>
+                </div>
+                <div class="card" style="text-align: center; padding: 1.5rem;">
+                    <i class="fab fa-aws" style="font-size: 2rem; color: var(--accent-color); margin-bottom: 1rem;"></i>
+                    <p style="font-size: 0.9rem;">AWS Machine Learning</p>
+                </div>
+                <div class="card" style="text-align: center; padding: 1.5rem;">
+                    <i class="fab fa-linux"
+                        style="font-size: 2rem; color: var(--accent-color); margin-bottom: 1rem;"></i>
+                    <p style="font-size: 0.9rem;">NDG Linux Essentials</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="hobbies">
+        <div class="container">
+            <h2>Hobbies & Interests</h2>
+            <div class="card-grid">
+                <div class="card" style="text-align: center;">
+                    <i class="fas fa-chess"
+                        style="font-size: 3rem; color: var(--accent-color); margin-bottom: 1.5rem;"></i>
+                    <h3>Chess</h3>
+                    <p>Enthusiastic chess player who enjoys strategy, tactical analysis, and the competitive thrill of
+                        the game.</p>
+                </div>
+                <a href="#movies" class="card" style="text-align: center; text-decoration: none; cursor: pointer;">
+                    <i class="fas fa-film"
+                        style="font-size: 3rem; color: var(--accent-color); margin-bottom: 1.5rem;"></i>
+                    <h3>Movies</h3>
+                    <p>Avid movie buff with 220 films watched. Favorites include:</p>
+
+                    <span class="btn btn-primary"
+                        style="padding: 0.5rem 1.2rem; font-size: 0.8rem; margin-top: 1rem;">View Movie Gallery</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <section id="movies">
+        <div class="container">
+            <div style="text-align: center; margin-bottom: 3rem;">
+                <h2>Cinematic Favorites</h2>
+                <p style="color: #86868b;">A collection of films that have left a lasting impression. Curated from my <a
+                        href="https://letterboxd.com/shreyashgupta/" target="_blank"
+                        style="color: var(--accent-color);">Letterboxd</a>.</p>
+            </div>
+            <div class="movie-grid">
+                <div class="movie-card">
+                    <img src="https://assetscdn1.paytm.com/images/cinema/Nayak-15c0def0-ee84-11ef-8cb3-05c6c7d276fb.jpeg?format=webp"
+                        alt="Nayak (1966)">
+                    <div class="movie-info">
+                        <h3>Nayak (1966)</h3>
+                        <p>Satyajit Ray</p>
+                    </div>
+                </div>
+                <div class="movie-card">
+                    <img src="https://th.bing.com/th/id/R.3bf8d77d5a4cf5e1bba48d26ba53b961?rik=iG3RjM3lQLDr%2fg&riu=http%3a%2f%2fwww.impawards.com%2f2006%2fposters%2fnamesake_xlg.jpg&ehk=ru9K1YexLwwLQbgGj654e0pHrQzHxm9SFbGRfCTTDcU%3d&risl=&pid=ImgRaw&r=0"
+                        alt="The Namesake (2006)">
+                    <div class="movie-info">
+                        <h3>The Namesake (2006)</h3>
+                        <p>Mira Nair</p>
+                    </div>
+                </div>
+                <div class="movie-card">
+                    <img src="https://tse1.mm.bing.net/th/id/OIP.3NvaV63ZX-G1PhD1QMfAWgHaKL?rs=1&pid=ImgDetMain&o=7&rm=3"
+                        alt="Gaman (1978)">
+                    <div class="movie-info">
+                        <h3>Gaman (1978)</h3>
+                        <p>Muzaffar Ali</p>
+                    </div>
+                </div>
+                <div class="movie-card">
+                    <img src="https://image.tmdb.org/t/p/original/gBiC8PvATw7cMhszMvPVBuTt93M.jpg"
+                        alt="No Smoking (2007)">
+                    <div class="movie-info">
+                        <h3>No Smoking (2007)</h3>
+                        <p>Anurag Kashyap</p>
+                    </div>
+                </div>
+                <div class="movie-card">
+                    <img src="https://th.bing.com/th/id/OIP.KCqFEqvGvcbauIXXd0Ua8gHaKe?w=122&h=180&c=7&r=0&o=7&dpr=1.3&pid=1.7&rm=3"
+                        alt="OM Dar-B-Dar (1988)">
+                    <div class="movie-info">
+                        <h3>OM Dar-B-Dar (1988)</h3>
+                        <p>Kamal Swaroop</p>
+                    </div>
+                </div>
+                <div class="movie-card">
+                    <img src="https://th.bing.com/th/id/OIP.WIf9orc4d2zX-UiyLsrQ3wHaJM?w=208&h=259&c=7&r=0&o=7&dpr=1.3&pid=1.7&rm=3"
+                        alt="daysof beign wild">
+                    <div class="movie-info">
+                        <h3>Days of Beign Wild 1990</h3>
+                        <p>Wong kar Wai</p>
+                    </div>
+                </div>
+
+                <div class="movie-card">
+                    <img src="https://th.bing.com/th/id/OIP.tacvCWjz_BblNIK-TI0WugHaLH?w=204&h=306&c=7&r=0&o=7&dpr=1.3&pid=1.7&rm=3"
+                        alt="mirror">
+                    <div class="movie-info">
+                        <h3>The mirror(1975)</h3>
+                        <p>Andrie Tarkovsky</p>
+                    </div>
+                </div>
+
+                <div class="movie-card">
+                    <img src="https://i.pinimg.com/736x/a6/9f/31/a69f3158fa34c7cfb5f86111a084d25b.jpg"
+                        alt="daysof beign wild">
+                    <div class="movie-info">
+                        <h3>Eternal sunshine of spotless mind 2004
+                            <p>Micheal Gondry
+                    </div>
+                </div>
+
+                <div class="movie-card">
+                    <img src="https://s3.amazonaws.com/criterion-production/release_boxshots/5128-34ca29f6437701da26c0c90fe562aa88/Ig69JxncjZAANhgeJAX0Fhn2sIk75B_original.jpg"
+                        alt="daysof beign wild">
+                    <div class="movie-info">
+                        <h3>In the mood for love 2000
+                            <p>Wong kar Wai</p>
+                    </div>
+                </div>
+
+
+
+                <div class="movie-card">
+                    <img src="https://www.themoviedb.org/t/p/original/4DdGPmvA1vg5uyl5quFelo8ohoB.jpg
+                        alt=" daysof beign wild">
+                    <div class="movie-info">
+                        <h3>Barry Lyndon 1975
+                            <p>Stanley kubrick</p>
+                    </div>
+                </div>
+
+
+
+
+                <div class="movie-card">
+                    <img src="https://image.tmdb.org/t/p/original/ve72VxNqjGM69Uky4WTo2bK6rfq.jpg"
+                        alt="daysof beign wild">
+                    <div class="movie-info">
+                        <h3>2001 A space Odyssey 1968
+                            <p>stanley kubrick
+                    </div>
+                </div>
+
+
+
+
+                <div class="movie-card">
+                    <img src="https://cdn.posteritati.com/posters/000/000/071/054/closeup-md-web.jpg"
+                        alt="daysof beign wild">
+                    <div class="movie-info">
+                        <h3>Close up 1990
+                            <p>Abbas Kirostami
+                    </div>
+                </div>
+
+
+
+            </div>
+            <div>
+
+            </div>
+
+            <p style="color: #040449;">Find full collection here on this link <a
+                    href="https://letterboxd.com/shreyashgupta/" target="_blank"
+                    style="color: var(--accent-color);">Letterboxd</a>.</p>
+            <div style="text-align: center; margin-top: 4rem;">
+                <a href="#hobbies" class="btn btn-primary"
+                    style="background: transparent; border: 1px solid #000; color: #000;">Back to Hobbies</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact">
+        <div class="container" style="text-align: center;">
+            <h2>Get In Touch</h2>
+            <div class="card" style="max-width: 600px; margin: 0 auto;">
+                <p style="margin-bottom: 2rem;">I'm currently looking for new opportunities in Data Engineering. Feel
+                    free to reach out!</p>
+                <div class="contact-links">
+                    <a href="mailto:shreyashgupta60@gmail.com" title="Email"><i class="fas fa-envelope"></i></a>
+                    <a href="https://linkedin.com" target="_blank" title="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                    <a href="https://github.com" target="_blank" title="GitHub"><i class="fab fa-github"></i></a>
+
+                </div>
+                <a href="mailto:shreyashgupta60@gmail.com" class="btn btn-primary">Send a Message</a>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Shreyash Gupta. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+
+</html>
